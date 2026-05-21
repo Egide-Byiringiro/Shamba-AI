@@ -1,0 +1,15 @@
+{
+  "lastUpdated": "2025-05-20",
+  "currency": "RWF",
+  "unit": "per kg",
+  "prices": [
+    {"crop":"Ibirayi","cropEn":"Potato","pricePerKg":620,"market":"Kimironko","trend":"rising"},
+    {"crop":"Ibigori","cropEn":"Maize","pricePerKg":380,"market":"Nyabugogo","trend":"stable"},
+    {"crop":"Ibishyimbo","cropEn":"Beans","pricePerKg":850,"market":"Kimironko","trend":"rising"},
+    {"crop":"Ikijumba","cropEn":"Sweet Potato","pricePerKg":290,"market":"Musanze","trend":"falling"},
+    {"crop":"Inyanya","cropEn":"Tomato","pricePerKg":450,"market":"Nyabugogo","trend":"stable"},
+    {"crop":"Inzabibu","cropEn":"Banana","pricePerKg":200,"market":"Rubavu","trend":"stable"},
+    {"crop":"Ingano","cropEn":"Wheat","pricePerKg":520,"market":"Huye","trend":"rising"},
+    {"crop":"Urugwiro","cropEn":"Sorghum","pricePerKg":310,"market":"Nyagatare","trend":"stable"}
+  ]
+}
